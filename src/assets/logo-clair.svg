@@ -1,4 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40" fill="none">
-  <text x="0" y="28" font-family="'Marcellus', serif" font-size="24" fill="#FFFFFF">RM Nails</text>
-  <text x="124" y="28" font-family="'Marcellus', serif" font-size="24" fill="#C9A66B">07</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" role="img" aria-label="RM Nails 07 — Studio de beauté">
+  <defs>
+    <linearGradient id="orRMClair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAD5A3" />
+      <stop offset="45%" stop-color="#C9A66B" />
+      <stop offset="100%" stop-color="#B08F52" />
+    </linearGradient>
+  </defs>
+
+  <text x="140" y="44"
+        font-family="Marcellus, 'Cormorant Garamond', Georgia, serif"
+        font-size="48" font-weight="400"
+        letter-spacing="-1"
+        text-anchor="middle"
+        fill="url(#orRMClair)">RM</text>
+
+  <text x="140" y="72"
+        font-family="Marcellus, Georgia, serif"
+        font-size="23" letter-spacing="0.5"
+        text-anchor="middle"
+        fill="#FFFFFF">RM Nails 07</text>
+
+  <text x="140" y="89"
+        font-family="Inter, system-ui, sans-serif"
+        font-size="10" letter-spacing="1.6"
+        text-anchor="middle"
+        fill="rgba(255,255,255,0.72)">STUDIO DE BEAUTÉ</text>
 </svg>

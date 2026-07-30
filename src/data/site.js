@@ -1,6 +1,9 @@
 // Constantes centralisées du site. Aucune valeur en dur ailleurs.
 export const site = {
   nom: 'RM Nails 07',
+  baseline: 'Studio de beauté',
+  signature: 'By Maeline',
+  prenom: 'Maeline',
   metier: 'Prothésiste ongulaire',
 
   // Téléphone
@@ -20,6 +23,9 @@ export const site = {
   instagramHandle: '@rm.nails_07',
   instagramUrl: 'https://instagram.com/rm.nails_07',
   email: 'contact@rmnails07.fr',
+
+  // Site
+  urlSite: 'https://rmnails07.fr',
 
   // Cartes
   googleMapsUrl:
